@@ -1,7 +1,5 @@
 <div align="center">
 
-# MCflare Wiki
-
 **Practical setup and operations for MCflare.**
 
 [Repository](https://github.com/Phloraxx/mcflare) · [Releases](https://github.com/Phloraxx/mcflare/releases) · [Discussions](https://github.com/Phloraxx/mcflare/discussions)
